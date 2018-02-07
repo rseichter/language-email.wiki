@@ -11,3 +11,8 @@ opportunity to create my first Atom package.
 
 This grammar comes with reasonable defaults, like 72 character line length,
 "soft" tabs, etc., but you can customise things via the Atom settings. Enjoy.
+
+![Sample email](https://www.seichter.de/img/language-email/atom_2018-02-07_10-04-31.png)
+
+The image shows quote-level highlighting of language-email. The text is based on a random message from the
+Postfix mailing list, with user details removed.
