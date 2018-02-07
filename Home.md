@@ -1,4 +1,6 @@
-## language-email for Atom
+# language-email for the Atom editor
+
+## Idea
 
 This "grammar" (which is [Atom](https://atom.io/) speak, not my idea) was
 written because I have a particular style when writing emails. I have been
@@ -9,13 +11,20 @@ highlighting, profile, or whatever the mechanism was called. For the Atom
 editor, a grammar is apparently the way to go, and it also gave me the
 opportunity to create my first Atom package.
 
+## Usage
+
 As a default, the grammar will be activated for all files with *.eml* and *.email*
-name suffixes.
+name suffixes. To change the quote-level of the selected text, use the menu item
+Edit -> Toggle Comments (macOS default key is `Cmd-/`). Different quote-levels will
+be shown in different colours, depending on your Atom theme. A line starting with
+"--(space)" is treated as the start of an email signature.
 
 This grammar comes with reasonable defaults, like 72 character line length,
 "soft" tabs, etc., but you can customise things via the Atom settings. Enjoy.
 
-![Sample email](https://www.seichter.de/img/language-email/atom_2018-02-07_10-32-21.png)
+## What it looks like
 
-The image shows quote-level highlighting of language-email. The text is based on a random message from the
+The image shows quote-level highlighting. The text is based on a random message from the
 Postfix mailing list, with user details removed.
+
+![Sample email](https://www.seichter.de/img/language-email/atom_2018-02-07_10-32-21.png)
