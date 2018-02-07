@@ -9,10 +9,13 @@ highlighting, profile, or whatever the mechanism was called. For the Atom
 editor, a grammar is apparently the way to go, and it also gave me the
 opportunity to create my first Atom package.
 
+As a default, the grammar will be activated for all files with *.eml* and *.email*
+name suffixes.
+
 This grammar comes with reasonable defaults, like 72 character line length,
 "soft" tabs, etc., but you can customise things via the Atom settings. Enjoy.
 
-![Sample email](https://www.seichter.de/img/language-email/atom_2018-02-07_10-04-31.png)
+![Sample email](https://www.seichter.de/img/language-email/atom_2018-02-07_10-32-21.png)
 
 The image shows quote-level highlighting of language-email. The text is based on a random message from the
 Postfix mailing list, with user details removed.
